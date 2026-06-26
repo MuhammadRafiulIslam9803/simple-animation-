@@ -1,0 +1,29 @@
+/* Header Section Styles */
+.header{
+    text-align: center;
+    padding: 20px;
+}
+/* Feild style */
+.field{
+    border: 2px solid #69e161;
+    border-radius: 10px;
+}
+.field:hover .bat{
+    transform: rotate(-45deg);
+    transform-origin: top right;
+}
+.field:hover .ball{
+    transform: translate(950px, -500px);
+    transition: transform 1s ease-in-out;
+}
+/* Bat Styles */
+
+/* Ball Styles */
+.ball{
+    background-color: #ff0000;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: relative;
+    left: 503px;
+}
