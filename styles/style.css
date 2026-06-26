@@ -13,17 +13,23 @@
     transform-origin: top right;
 }
 .field:hover .ball{
-    transform: translate(950px, -500px);
-    transition: transform 1s ease-in-out;
+    transform: translate(80rem, -13.125rem);
+    
 }
 /* Bat Styles */
+.bat{
+    width: 15rem;
+    height: 15rem;
+    transition: transform 0.1s ease-in-out;
+}
 
 /* Ball Styles */
 .ball{
     background-color: #ff0000;
-    width: 50px;
-    height: 50px;
+    width: 25px;
+    height: 25px;
     border-radius: 50%;
     position: relative;
-    left: 503px;
+    left: 14rem;
+    transition: transform 1s ease-in-out;
 }
