@@ -1,19 +1,31 @@
 /* Header Section Styles */
+.body{
+    background-color: rgb(4, 101, 69);
+}
 .header{
+    background-color: rgb(10, 171, 117);
+    color: white;
+    font-size: 2rem;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    font-weight: 600;
     text-align: center;
     padding: 20px;
+    border: 2px solid #021201;
+    border-radius: 10px;
 }
 /* Feild style */
 .field{
-    border: 2px solid #69e161;
+    border: 2px solid #021201;
     border-radius: 10px;
+    padding: 20px;
+    background-color: rgb(10, 171, 117);
 }
 .field:hover .bat{
     transform: rotate(-45deg);
     transform-origin: top right;
 }
 .field:hover .ball{
-    transform: translate(80rem, -13.125rem);
+    transform: translate(78rem, -13.125rem);
     
 }
 /* Bat Styles */
@@ -25,7 +37,7 @@
 
 /* Ball Styles */
 .ball{
-    background-color: #ff0000;
+    background-color: white;
     width: 25px;
     height: 25px;
     border-radius: 50%;
